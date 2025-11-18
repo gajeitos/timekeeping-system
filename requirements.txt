@@ -1,0 +1,30 @@
+# FastAPI and web server
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Database
+sqlalchemy
+pymysql
+cryptography
+alembic
+
+# Authentication & Security
+python-jose[cryptography]
+bcrypt==4.0.1
+python-dotenv
+pydantic[email]
+pydantic-settings
+
+# QR Code generation
+qrcode[pil]
+pillow
+
+# Utilities
+pydantic
+email-validator
+
+# Testing
+pytest
+pytest-asyncio
+httpx
